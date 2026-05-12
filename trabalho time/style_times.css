@@ -1,0 +1,125 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body.Primeira-pagina{
+    background-image: url(assent_times/1747422876183925.avif) ;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    text-align: center;
+    color: blueviolet;
+    font-size: medium;
+}
+button.primeiro-butao{
+    display: block;
+    padding: 10px 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: white;
+    font-size: 13px;
+    margin: 10px auto;
+}
+h1.Primeiro-h1{
+    color: black;
+    font-size: 80px;
+}
+h2.Primeiro-h2{
+    color: red;
+    font-size: 40px;
+}
+p.Primeiro-p{
+    color: white;
+    font-size: 30px;
+}
+body.Segunda-pagina{
+    background-image: url(assent_times/Bahia-escudo.webp);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;    
+}
+h1.Segundo-h1{
+    color: white;
+    text-align: center;
+}
+h2.Segundo-h2{
+    color: white;
+    text-align: center;
+}
+p.Segundo-p{
+    color: yellow;
+    font-size: 30px;
+}
+button.Bahia{
+    display: block;
+    padding: 10px 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: white;
+    font-size: 13px;
+    margin: 10px;
+
+}
+body.Terceira-pagina{
+    background-image: url(assent_times/Vitoria.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+h1.Terceiro-h1{
+    color: white;
+    text-align: center;
+}
+h2.Terceiro-h2{
+    color: white;
+    text-align: center;
+}
+p.Terceiro-p{
+    color: royalblue;
+    font-size: 30px;
+}
+button.Vitoria{
+    display: block;
+    padding: 10px 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: white;
+    font-size: 13px;
+    margin: 10px;
+
+}
+body.Quarta-pagina{
+    background-image: url(assent_times/ypiranga.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+h1.Quarto-h1{
+    color: white;
+    text-align: center;
+    
+}
+h2.Quarto-h2{
+    color: white;
+    text-align: center;
+}
+p.Quarto-p{
+    color: white;
+    font-size: 30px;
+}
+button.Ypiranga{
+      display: block;
+    padding: 10px 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: white;
+    font-size: 13px;
+    margin: 10px;
+
+}
